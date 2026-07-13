@@ -19,14 +19,15 @@ def make_binary_mask(mask: Image.Image, threshold=127) -> Image.Image:
     return Image.fromarray(binary)
 
 
-def random_mask(size, density=0.3):
+def random_mask(size, density=0.3, seed=None):
+    rng = np.random.RandomState(seed)
     mask = np.zeros((size[1], size[0]), dtype=np.uint8)
     num = max(1, int(density * 8))
     for _ in range(num):
-        cx = np.random.randint(0, size[0])
-        cy = np.random.randint(0, size[1])
-        rx = np.random.randint(size[0] // 10, size[0] // 3)
-        ry = np.random.randint(size[1] // 10, size[1] // 3)
+        cx = rng.randint(0, size[0])
+        cy = rng.randint(0, size[1])
+        rx = rng.randint(size[0] // 10, size[0] // 3)
+        ry = rng.randint(size[1] // 10, size[1] // 3)
         cv2.ellipse(mask, (cx, cy), (rx, ry), 0, 0, 360, 255, -1)
     return Image.fromarray(mask)
 
