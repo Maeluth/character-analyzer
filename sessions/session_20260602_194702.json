@@ -1,0 +1,76 @@
+{
+  "timestamp": "20260602_194702",
+  "main_path": "C:\\Users\\\u041c\u0438\u0445\u0430\u0435\u043b\u044c\\AppData\\Local\\Temp\\gradio\\0b70616259e50ed6a8f6e4040e209c9c40a90ed9f3a7426b5bab09fef0d3f5c5\\f33ae750-edc7-4eca-bd79-ede576073931.png",
+  "names": [
+    "Main",
+    "Sec1",
+    "Sec2",
+    "Sec3"
+  ],
+  "results": [
+    {
+      "gender": "Female.",
+      "age": "10-14 years.",
+      "hair_color": "The character has white hair.",
+      "hair_length": "Short.",
+      "hair_style": "The character has long white hair.",
+      "eye_color": "The character has red eyes.",
+      "facial_expression": "The character is smiling.",
+      "outfit_top": "The character is wearing a black jacket.",
+      "outfit_bottom": "The character is wearing a black jacket.",
+      "outfit_footwear": "The character has black shoes.",
+      "accessories": "The character has horns on her head.",
+      "distinctive_marks": "Yes, the character has red eyes.",
+      "background": "It's dark.",
+      "art_style": "3D"
+    },
+    {
+      "gender": "Male.",
+      "age": "Teen/Adults",
+      "hair_color": "The character has black hair.",
+      "hair_length": "Medium.",
+      "hair_style": "The character has long hair.",
+      "eye_color": "The character has red color eyes.",
+      "facial_expression": "The character is smiling.",
+      "outfit_top": "The character is wearing a black dress.",
+      "outfit_bottom": "The character is wearing a coat.",
+      "outfit_footwear": "The character is wearing black shoes.",
+      "accessories": "The character has horns.",
+      "distinctive_marks": "Yes, the character has dark marks on his face.",
+      "background": "Dark.",
+      "art_style": "3D"
+    },
+    {
+      "gender": "Female.",
+      "age": "10-14 years",
+      "hair_color": "The character has white hair.",
+      "hair_length": "Short.",
+      "hair_style": "The character has short hair.",
+      "eye_color": "The character has red eyes.",
+      "facial_expression": "The character has horns on its head.",
+      "outfit_top": "The character is wearing a black dress.",
+      "outfit_bottom": "The character is wearing a black dress.",
+      "outfit_footwear": "The character has black shoes.",
+      "accessories": "The character has horns on its head.",
+      "distinctive_marks": "Yes, the character has black marks on his face.",
+      "background": "It's red and black.",
+      "art_style": "3D"
+    },
+    {
+      "gender": "Female.",
+      "age": "10-14 years",
+      "hair_color": "The character has white hair.",
+      "hair_length": "Short.",
+      "hair_style": "The character has long white hair.",
+      "eye_color": "The character has violet color eyes.",
+      "facial_expression": "The character is smiling.",
+      "outfit_top": "The character is wearing a black jacket.",
+      "outfit_bottom": "The character is wearing a jacket.",
+      "outfit_footwear": "The character has no footwear.",
+      "accessories": "The character has horns on her head.",
+      "distinctive_marks": "Yes, the character has distinctive marks.",
+      "background": "It's dark.",
+      "art_style": "Anime"
+    }
+  ]
+}
